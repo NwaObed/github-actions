@@ -1,1 +1,1 @@
-GitHub Actions Cheatsheet
+# GitHub Actions Cheatsheet
